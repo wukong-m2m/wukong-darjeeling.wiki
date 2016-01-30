@@ -1,0 +1,1 @@
+The team plans for a milestone release 0.4 on Feb. 19, 2016. The planned tasks can be found at [Google Sheet](https://docs.google.com/spreadsheets/d/1SmOtE6c6QNAFYrtLQ8gCX7ieLFWCkgFfXo-kC3mJiJc/edit#gid=1041152544)
